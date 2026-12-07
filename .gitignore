@@ -1,0 +1,25 @@
+# Model weights and RefPacks (too large for git; link to them in the README instead)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Temp / work files
+*.tmp
+temp/
+scratch/
